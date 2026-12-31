@@ -10,9 +10,9 @@ h2{font-size:clamp(32px,4.2vw,52px);font-weight:600;line-height:1.08;letter-spac
 :lang(zh-CN) h2{letter-spacing:-.01em;line-height:1.2}
 img,video{display:block;max-width:100%;height:auto}
 a{color:inherit;text-underline-offset:.2em}
-:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:6px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .skip{position:fixed;left:12px;top:-60px;background:#fff;color:var(--ink);padding:10px 16px;border-radius:8px;z-index:9}.skip:focus{top:12px}
-.page{margin-right:calc(var(--panel) - var(--lap))}.page:focus-visible{outline:0;border-radius:0}
+.page{margin-right:calc(var(--panel) - var(--lap))}.page:focus-visible{outline:0}
 .band{padding:clamp(72px,11vh,128px) var(--x)}
 .soft{background:var(--soft)}
 
@@ -87,7 +87,7 @@ footer a{padding:8px 0}footer span{margin-right:auto;padding:8px 0;font-weight:6
   /* 左右各滚各的：在右侧打字时，左边的页面不会被带着跳 */
   html,body{height:100%;overflow:hidden}.page{height:100%;overflow-y:auto;scroll-behavior:smooth;scrollbar-width:none}.page::-webkit-scrollbar{display:none}
   .hero,.band:not(.film),.film>div,.world .t{padding-right:calc(var(--x) + var(--lap))}
-  .panel{display:block;position:fixed;inset:0 0 0 auto;width:var(--panel);background:var(--paper);border-radius:16px 0 0 16px;overflow:hidden;box-shadow:0 0 0 1px #0000001a,-14px 0 44px #0000001f;z-index:2}
+  .panel{display:block;position:fixed;inset:0 0 0 auto;width:var(--panel);background:var(--paper);border-radius:8px 0 0 8px;overflow:hidden;box-shadow:0 0 0 1px #0000001a,-14px 0 44px #0000001f;z-index:2}
   .panel img,.panel iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
   .panel img{object-fit:cover;object-position:top left}
   .panel iframe{opacity:0;transition:opacity .25s}.panel.on iframe{opacity:1}.panel.on img{visibility:hidden}
